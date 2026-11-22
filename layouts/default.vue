@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <template>
   <main class="site-shell">
     <Sidebar />
@@ -9,3 +10,13 @@
     </footer>
   </main>
 </template>
+=======
+<template>
+  <main>
+    <Sidebar />
+    <slot />
+    <!-- Particle Background -->
+    <ParticleBackground />
+  </main>
+</template>
+>>>>>>> 8840aec (feat: enhance projects page layout and functionality)
